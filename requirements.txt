@@ -1,0 +1,73 @@
+
+
+# ============================================================================
+# CORE LANGCHAIN PACKAGES
+# ============================================================================
+langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+
+#CORE LlamaIndex PACKAGES
+
+llama-index-core
+llama-index-llms-openai
+llama-index-llms-groq 
+llama-index-llms-openrouter 
+llama-index-llms-gemini
+llama-index-tools-tavily-research
+llama-index-output-parsers-langchain
+
+
+# ============================================
+# EMBEDDING INTEGRATIONS
+# ============================================
+llama-index-embeddings-openai
+llama-index-embeddings-huggingface
+
+
+# ============================================================================
+# LLM & EMBEDDING PROVIDERS
+# ============================================================================
+# OpenAI (required)
+langchain-openai
+openai
+
+# Google Gemini (optional - for Notebook 04)
+langchain-google-genai
+google-generativeai
+
+# Groq
+langchain-groq
+groq
+
+# OpenRouter 
+langchain-openrouter
+openrouter
+
+
+# HuggingFace (optional - for local embeddings)
+langchain-huggingface
+sentence-transformers
+
+# Environment Management (required)
+python-dotenv
+
+# Token counting (required for cost estimation)
+tiktoken
+
+# Jupyter Notebooks (required)
+jupyter
+notebook
+ipykernel
+
+# Numpy (required for similarity calculations)
+numpy
+
+# Matplotlib (required for visualizations)
+matplotlib
+jq
+unstructured
+langchain-google-genai
+tavily-python
+
